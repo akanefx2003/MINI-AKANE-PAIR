@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "http://mini-akane-pair.duckdns.org:26788/$1" }
+  ]
+}
